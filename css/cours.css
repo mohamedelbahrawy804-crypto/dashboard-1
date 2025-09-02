@@ -1,0 +1,43 @@
+.courses-page {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+@media (max-width:700px){
+    .courses-page {
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+}
+}
+.courses-page .box {
+    overflow: hidden;
+    position: relative;
+
+}
+.courses-page .box .text{
+    padding-left: 5px;
+}
+
+
+.courses-page .box .images img:first-child {
+    max-width: 100%;
+}
+
+.courses-page .box .images img:last-child {
+
+    box-shadow: 0 0 10px #fff;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 60px;
+    border-radius: 50%;
+}
+.courses-page .box button {
+    justify-self: center;
+}
+.courses-page .box::before {
+    content: "";
+    position: absolute;
+    bottom: 70px;
+    width: 100%;
+    height: 1px;
+    background-color: #444;
+}

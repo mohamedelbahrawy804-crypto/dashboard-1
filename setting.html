@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="This is our dashboard for you" />
+    <!-- main css template -->
+    <link rel="stylesheet" href="css/setting.css" />
+    <!-- framework template -->
+    <link rel="stylesheet" href="css/freamework.css" />
+    <!-- font-awesome library -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!--google fonts library-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Mozilla+Headline:wght@200..700&family=Noto+Sans+Mono:wght@100..900&family=Open+Sans:ital,wdth,wght@0,75..100,300..800;1,75..100,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- fav icon -->
+    <link
+      rel="shortcut icon"
+      href="image/setting-fav-icon.svg"
+      type="image/x-icon"
+    />
+    <title>Setting</title>
+  </head>
+
+  <body>
+    <div class="page d-flex">
+      <aside class="saidbar p-20 bg-white p-relative">
+        <h3 class="p-relative txt-c t-t-c m-t-0 mb-30">mohamed</h3>
+        <ul>
+          <li>
+            <a class="d-flex fs-14 align-c p-10 rad-6" href="index.html">
+              <i class="fa-solid fa-chart-line"></i>
+              <span class="f-bold">dashboard</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="active d-flex fs-14 align-c p-10 rad-6"
+              href="setting.html"
+            >
+              <i class="fa-solid fa-gear fa-fw"></i>
+              <span class="f-bold">settings</span>
+            </a>
+          </li>
+          <li>
+            <a class="d-flex fs-14 align-c p-10 rad-6" href="profile.html">
+              <i class="fa-solid fa-user fa-fw"></i>
+              <span class="f-bold">profile</span>
+            </a>
+          </li>
+          <li>
+            <a class="d-flex fs-14 align-c p-10 rad-6" href="projects.html">
+              <i class="fa-solid fa-diagram-project fa-fw"></i>
+              <span class="f-bold">projects</span>
+            </a>
+          </li>
+          <li>
+            <a class="d-flex fs-14 align-c p-10 rad-6" href="courses.html">
+              <i class="fa-solid fa-graduation-cap fa-fw"></i>
+              <span class="f-bold">courses</span>
+            </a>
+          </li>
+          <li>
+            <a class="d-flex fs-14 align-c p-10 rad-6" href="friends.html">
+              <i class="fa-solid fa-bars fa-fw"></i>
+              <span class="f-bold">friends</span>
+            </a>
+          </li>
+          <li>
+            <a class="d-flex fs-14 align-c p-10 rad-6" href="files.html">
+              <i class="fa-solid fa-file fa-fw"></i>
+              <span class="f-bold">files</span>
+            </a>
+          </li>
+          <li>
+            <a class="d-flex fs-14 align-c p-10 rad-6" href="plan.html">
+              <i class="fa-solid fa-pen fa-fw"></i>
+              <span class="f-bold">plans</span>
+            </a>
+          </li>
+        </ul>
+      </aside>
+      <div class="content w-full">
+        <!-- start head -->
+        <div class="head d-flex p-20 between-flex bg-white">
+          <div class="search p-relative">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+              type="search"
+              placeholder="Tape A Keyword"
+              class="p-10 rad-6"
+            />
+          </div>
+          <div class="right-head d-flex align-c m-r-10">
+            <span class="p-relative">
+              <i class="fa-solid fa-bell fa-lg p-relative m-r-10"></i>
+              <ul class="meg-not p-10 rad-6">
+                <li class="d-flex g-15">
+                  <span>mohamed</span>
+                  <p>new message</p>
+                </li>
+                <li class="d-flex g-15">
+                  <span>karim</span>
+                  <p>send connection</p>
+                </li>
+                <li class="d-flex g-15">
+                  <span>ammar</span>
+                  <p>sent photo</p>
+                </li>
+                <li class="d-flex g-15">
+                  <span>ahmed</span>
+                  <p>missed call</p>
+                </li>
+              </ul>
+            </span>
+            <img class="w-img-5" src="image/avatar.png" alt="" />
+          </div>
+        </div>
+        <!-- end head -->
+        <!-- start information -->
+        <h1 class="p-relative p-20 t-t-c mb-30">setting</h1>
+        <div class="page-info d-grid p-20">
+          <!-- start site-control -->
+          <div class="site-control bg-white p-relative p-20 p-b-30 rad-10">
+            <h3 class="t-t-c fs-30">site control</h3>
+            <p class="t-t-c c-777 mb-30">
+              Control The Website If There Is Maintenance
+            </p>
+            <div class="access-website d-flex space-between align-c">
+              <div class="text">
+                <p>Website Control</p>
+                <p class="c-777">Open/Close Website And Type The Reason</p>
+              </div>
+              <span class="p-relative"></span>
+            </div>
+            <textarea
+              class="p-10"
+              placeholder="Close Message content"
+            ></textarea>
+          </div>
+          <!-- end site-control -->
+          <!-- start General info  -->
+          <div class="General-info bg-white p-relative p-20 p-b-30 rad-10">
+            <h3 class="t-t-c fs-30">General Info</h3>
+            <p class="t-t-c c-777 mb-30">
+              General Information About Your Account
+            </p>
+            <form action="" class="d-flex flex-column g-15">
+              <div class="row d-flex flex-column">
+                <label for="name" class="c-777 t-t-c">fist name</label>
+                <input id="name" type="text" />
+              </div>
+              <div class="row d-flex flex-column">
+                <label for="last" class="c-777 t-t-c">last name</label>
+                <input id="last" type="text" />
+              </div>
+              <div class="row d-flex flex-column">
+                <label class="c-777" for="email">your email</label>
+                <div class="change d-flex align-c space-between">
+                  <input
+                    class="disabled"
+                    type="email"
+                    placeholder="email@email.com"
+                    disabled
+                  />
+                  <button class="bs-sheep">
+                    <a href="resetemail.html">change</a>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+          <!-- end General info  -->
+          <!-- start Security-Info  -->
+          <div class="Security-Info bg-white p-relative p-20 p-b-30 rad-10">
+            <h3 class="t-t-c fs-30">Security Info</h3>
+            <p class="t-t-c c-777 mb-30">
+              Security Information About Your Account
+            </p>
+            <div class="content">
+              <div class="box d-flex align-c space-between mb-10">
+                <div class="text">
+                  <p class="fs-20">Password</p>
+                  <p class="c-777">Last Change On 25/10/2021</p>
+                </div>
+                <button class="bs-sheep">change</button>
+              </div>
+              <div class="box d-flex align-c space-between mb-10">
+                <div class="text">
+                  <p class="fs-20">Two-Factor Authentication</p>
+                  <p class="c-777">Enable/Disable The Feature</p>
+                </div>
+                <span class="p-relative span-cursor"></span>
+              </div>
+              <div class="box d-flex align-c space-between mb-10">
+                <div class="text">
+                  <p class="fs-20">Devices</p>
+                  <p class="c-777">Check The Login Devices List</p>
+                </div>
+                <button class="device bs-sheep">change</button>
+              </div>
+            </div>
+          </div>
+          <!-- start Security-Info  -->
+          <!-- start Social Info  -->
+          <div class="social-info bg-white p-20 p-b-30 rad-10">
+            <h3 class="t-t-c fs-30">Social Info</h3>
+            <p class="t-t-c c-777 mb-30">Social Media Information</p>
+            <div class="row d-flex align-c mb-15">
+              <i class="fa-brands fa-facebook c-777 center-flex"></i>
+              <input class="w-full" type="text" placeholder="Facebook Name" />
+            </div>
+            <div class="row d-flex align-c mb-15">
+              <i class="fa-brands fa-linkedin c-777 center-flex"></i>
+              <input class="w-full" type="text" placeholder="linkedin Name" />
+            </div>
+            <div class="row d-flex align-c mb-15">
+              <i class="fa-brands fa-twitter c-777 center-flex"></i>
+              <input class="w-full" type="text" placeholder="twitter Name" />
+            </div>
+            <div class="row d-flex align-c mb-15">
+              <i class="fa-brands fa-github c-777 center-flex"></i>
+              <input class="w-full" type="text" placeholder="github Name" />
+            </div>
+          </div>
+          <!-- end Social Info -->
+          <!-- start Widgets Control -->
+          <div class="widgets-control bg-white p-20 p-b-30 rad-10">
+            <h3 class="t-t-c fs-30">Widgets Control</h3>
+            <p class="t-t-c c-777 mb-30">Show/Hide Widgets</p>
+            <ul class="content">
+              <li class="d-flex mb-15">
+                <input class="center-flex" id="one" type="checkbox" checked />
+                <label class="p-relative" for="one">Quick Draft</label>
+              </li>
+              <li class="d-flex g-10 mb-15">
+                <input class="center-flex" id="two" type="checkbox" checked />
+                <label class="p-relative" for="two">Quick Draft</label>
+              </li>
+              <li class="d-flex mb-15">
+                <input class="center-flex" id="three" type="checkbox" />
+                <label class="p-relative" for="three">Quick Draft</label>
+              </li>
+              <li class="d-flex mb-15">
+                <input class="center-flex" id="four" type="checkbox" />
+                <label class="p-relative" for="four">Quick Draft</label>
+              </li>
+              <li class="d-flex mb-15">
+                <input class="center-flex" id="five" type="checkbox" />
+                <label class="p-relative" for="five">Quick Draft</label>
+              </li>
+              <li class="d-flex mb-15">
+                <input class="center-flex" id="six" type="checkbox" />
+                <label class="p-relative" for="six">Quick Draft</label>
+              </li>
+            </ul>
+          </div>
+          <!-- end Widgets Control -->
+          <!-- start Backup Manager -->
+          <div class="backup-manager bg-white p-20 p-b-30 rad-10">
+            <h3 class="t-t-c fs-30">Backup Manager</h3>
+            <p class="t-t-c c-777 mb-30">Control Backup Time And Location</p>
+            <ul class="content">
+              <li class="d-flex align-c">
+                <input type="radio" name="Backup" id="daily" checked />
+                <label class="p-relative t-t-c" for="daily">daily</label>
+              </li>
+              <li class="d-flex align-c">
+                <input type="radio" name="Backup" id="weekly" />
+                <label class="p-relative" for="weekly">weekly</label>
+              </li>
+              <li class="d-flex align-c">
+                <input type="radio" name="Backup" id="monthly" />
+                <label class="p-relative" for="monthly">monthly</label>
+              </li>
+            </ul>
+            <div class="diff d-flex">
+              <div class="box d-flex flex-column align-c">
+                <i class="fa-solid fa-bars-progress"></i>
+                <span>Management </span>
+              </div>
+              <div class="box d-flex flex-column align-c">
+                <i class="fa-solid fa-bars-progress"></i>
+                <span>Management </span>
+              </div>
+              <div class="box d-flex flex-column align-c">
+                <i class="fa-solid fa-bars-progress"></i>
+                <span>Management </span>
+              </div>
+            </div>
+          </div>
+          <!-- end Backup Manager -->
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

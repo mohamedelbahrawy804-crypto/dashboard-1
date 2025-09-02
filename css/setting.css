@@ -1,0 +1,570 @@
+/* start global variables */
+:root {
+    --blue-color: #0075ff;
+    --red-color: #f44336;
+    --orange-color: #f59e0b;
+    --green-color: #22c55e;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "open sans", sans-serif;
+
+}
+
+*:focus {
+    outline: none;
+}
+
+li {
+    list-style: none;
+
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+::-webkit-scrollbar {
+    width: 15px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: #777;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: blue;
+}
+
+html {
+    overflow-y: scroll;
+    scrollbar-gutter: stable;
+}
+
+html::-webkit-scrollbar {
+    width: 15px;
+}
+
+html::-webkit-scrollbar-track {
+    background-color: #777;
+}
+
+html::-webkit-scrollbar-thumb {
+    background-color: blue;
+}
+
+/* end global variables */
+.page {
+    background-color: #F1F5F9;
+    min-height: 100vh;
+}
+
+.page .saidbar {
+    width: 250px;
+    box-shadow: 0 0 10px #777;
+}
+
+/* line and circle in the middle for h3 */
+.page .saidbar h3::before,
+.page .saidbar h3::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #000;
+}
+
+.page .saidbar h3::before {
+    bottom: -11px;
+    width: 115px;
+    height: 2px;
+}
+
+/* end line and circle in the middle for h3 */
+.page .saidbar h3::after {
+    bottom: -18px;
+    width: 11px;
+    height: 12px;
+    border-radius: 50%;
+    border: 3px solid #fff;
+}
+
+.page .saidbar>ul>li {
+    margin-bottom: 5px;
+}
+
+.page .saidbar>ul>li .active {
+    background-color: #f6f6f6;
+}
+
+.page .saidbar>ul>li:hover {
+    background-color: #f6f6f6;
+}
+
+.page .saidbar>ul>li span {
+    text-transform: capitalize;
+    margin-left: 10px;
+}
+
+/* start media for said bar even noe */
+@media (max-width:772px) {
+    .page .saidbar {
+        width: 58px;
+        padding: 10px;
+        transition: width 0.3s linear;
+    }
+
+    /* end media for said bar even noe */
+    /*hover on saidbar for make him larger than now */
+    .page .saidbar:hover {
+        position: absolute;
+        min-height: 100vh;
+        width: 250px;
+        padding: 20px;
+
+        z-index: 1;
+    }
+
+    .page .saidbar:hover ul>li>a>span,
+    .page .saidbar:hover h3::before,
+    .page .saidbar:hover h3::after {
+        display: block;
+    }
+
+    .page .saidbar:hover h3 {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    /*end hover on saidbar for make him larger than now */
+    .page .saidbar>ul>li>a {
+        padding: 5px;
+    }
+
+    .page .saidbar>ul>li>a>span,
+    .page .saidbar h3::before,
+    .page .saidbar h3::after {
+        display: none;
+    }
+
+    .page .saidbar>h3 {
+        margin-bottom: 5px;
+        font-weight: bold;
+        font-size: 9px;
+    }
+
+}
+
+/* end media for said bar even noe */
+/* start the header of page */
+/* start layout the search par on left in head */
+.head .search input {
+    padding-left: 35px;
+    border: 1px solid #ddd;
+    width: 75%;
+    transition: 0.3s;
+}
+
+.head .search i {
+    position: absolute;
+    top: 50%;
+    left: 7px;
+    transform: translateY(-50%);
+    color: #777;
+}
+
+.head .search:has(input:focus) i {
+    cursor: pointer;
+}
+
+.head .search input::placeholder {
+    position: relative;
+    left: 5px;
+}
+
+.head .search input:focus::placeholder {
+    color: transparent;
+}
+
+.head .search input:focus {
+    width: 100%;
+}
+
+/* end layout the search par on left in head */
+.right-head {
+    width: 25px;
+}
+
+.right-head img {
+    width: 100%;
+}
+
+.right-head span::before:not(:last-child) {
+    content: "";
+    position: absolute;
+    top: -5px;
+    right: 4px;
+    background-color: red;
+    border-radius: 50%;
+    width: 10px;
+    height: 10px;
+}
+
+.right-head span ul {
+    position: absolute;
+    top: calc(100% + 40px);
+    right: 0;
+    width: 250px;
+    background-color: #f6f4f4;
+    opacity: 0;
+    z-index: -1;
+    transition: 0.5S;
+}
+
+.right-head span>ul>li {
+    margin-bottom: 5px;
+    text-transform: capitalize;
+}
+
+.right-head span i:hover+ul {
+    opacity: 1;
+    z-index: 1;
+    top: calc(100% + 2px)
+}
+
+/* end the header of page */
+/* start the heading of the page */
+.page .content h1::before,
+.page .content h1::after {
+    content: "";
+    position: absolute;
+    bottom: 0px;
+    left: 22px;
+    height: 3px;
+}
+
+.page .content h1::before {
+    width: 165px;
+    background-color: #ffffff;
+}
+
+.page .content h1::after {
+    width: 50px;
+    background-color: #000000;
+}
+
+/* end the heading of the page */
+/* start the container of content called  "page info" */
+.page .page-info {
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+    gap: 15px;
+}
+
+@media(max-width:600px) {
+    .page .page-info {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+}
+
+/* start site control */
+.site-control .access-website>span {
+    width: 80px;
+    height: 30px;
+    background-color: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.5s;
+}
+
+.site-control .access-website>span::before {
+    content: "X";
+    text-align: center;
+    position: absolute;
+    top: 1;
+    right: 0;
+    transform: translateX(-2px);
+    width: 9px;
+    height: 9px;
+    border-radius: 50px;
+    padding: 10px;
+    background-color: #777;
+    color: #000;
+    display: flex;
+    align-items: center;
+    transition: 0.5s;
+}
+
+.site-control .access-website>span:hover {
+    background-color: var(--blue-color);
+}
+
+.site-control .access-website>span:hover::before {
+    content: ";)";
+    right: 60%;
+    background-color: rgb(255, 255, 255);
+}
+
+.site-control textarea {
+    min-height: 160px;
+    max-height: 160px;
+    max-width: 100%;
+    min-width: 100%;
+    margin-top: 15px;
+}
+
+/* start media */
+@media (max-width:545px) {
+    .site-control .access-website {
+        flex-direction: column;
+        text-align: center;
+        line-height: 1.5;
+    }
+
+    .site-control .access-website>.text>p:first-child {
+        font-size: 20px;
+    }
+
+    .site-control .access-website>.text>p:last-child {
+        font-size: 15px;
+        margin-bottom: 10px;
+    }
+}
+
+/* end site control */
+/* start General-info*/
+.General-info form .row input {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+.General-info form .row:last-child button {
+    background-color: transparent;
+    color: #5555deed;
+    font-weight: 100;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.General-info form .row:last-child button:hover {
+    color: #1b1bf6ed;
+}
+
+.General-info form .row .change input {
+    width: 80%;
+    margin-top: 10px;
+}
+
+.General-info form .row .change .disabled {
+    cursor: no-drop;
+    background-color: #7777772b;
+}
+
+/* end General-info */
+/* start Security Info */
+.Security-Info .content .box:not(:last-child) {
+    border-bottom: 1px solid #ddd;
+    padding: 20px 0;
+}
+
+.Security-Info .content .box .text {
+    line-height: 1.3;
+}
+
+.Security-Info .content .box>span::before {
+    content: "X";
+    text-align: center;
+    position: absolute;
+    top: 1;
+    right: 0;
+    transform: translateX(-2px);
+    width: 9px;
+    height: 9px;
+    border-radius: 50px;
+    padding: 10px;
+    background-color: #777;
+    color: #000;
+    display: flex;
+    align-items: center;
+    transition: 0.5s;
+}
+
+.Security-Info .content .box>span:hover::before {
+    content: ";)";
+    right: 60%;
+    background-color: rgb(255, 255, 255);
+}
+
+.Security-Info .content .box .device {
+    background-color: #DDD;
+    color: #000;
+}
+
+/* end Security Info */
+/* start Social Info */
+.Social-Info .row input {
+    padding-left: 45px;
+}
+
+.social-info .row input {
+    height: 50px;
+    border: 1px solid #ddd;
+    padding-left: 10px;
+    border-radius: 0 6px 6px 0;
+}
+
+.social-info .row i {
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    background-color: #d5d5d5;
+    font-size: 25px;
+    border-radius: 6px 0 0 6px;
+    border-right: 1px solid #777;
+    transition: 0.3s;
+}
+
+.social-info>div:focus-within i {
+    color: #000;
+}
+
+/* end Social Info */
+/* start Widgets Control */
+.widgets-control .content input {
+    display: none;
+}
+
+.widgets-control .content li:hover input,
+.widgets-control .content li:hover label {
+    cursor: pointer;
+
+}
+
+.widgets-control .content li label {
+    font-size: 18px;
+    padding-left: 30px;
+    font-family: ui-serif;
+}
+
+.widgets-control .content li label::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 0;
+    width: 14px;
+    height: 14px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    transition: 0.4s;
+}
+
+.widgets-control .content li label:hover::before {
+    border-color: var(--blue-color);
+}
+
+.widgets-control .content li label::after {
+    font-family: "Font Awesome 5 Free";
+    content: "\f00c";
+    font-weight: 900;
+    position: absolute;
+    top: 50%;
+    left: 0px;
+    transform: translateY(-50%) scale(0);
+    width: 15px;
+    height: 15px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: blue;
+    color: #FFF;
+    font-size: 12px;
+    transition: 0.2s;
+}
+
+.widgets-control .content input[type="checkbox"]:checked+label:after {
+    transform: translateY(-50%) scale(1) rotate(360deg);
+}
+
+/* end Widgets Control */
+/* start Backup Manager */
+.backup-manager .content>li label {
+    font-size: 20px;
+    font-weight: 500;
+    padding-left: 30px;
+}
+
+.backup-manager .content>li input {
+    display: none;
+}
+
+.backup-manager .content>li label::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    border: 1px solid #020202;
+}
+
+.backup-manager .content>li label:hover::before {
+    border-color: blue;
+}
+
+.backup-manager .content>li label::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 3px;
+    transform: translateY(-50%) scale(0);
+    width: 9px;
+    height: 9px;
+    background-color: blue;
+    border-radius: 50%;
+    transition: 0.5s;
+}
+
+.backup-manager .content>li input[type="radio"]:checked+label::after {
+    transform: translateY(-50%) scale(1);
+}
+.backup-manager .content>li input[type="radio"]:checked+label::before {
+    border-color: blue;
+}
+
+.backup-manager .diff {
+    margin-top:10px;
+    justify-content: space-evenly;
+    padding:20px 0;
+    border-top: 1px solid #777;
+    border-bottom: 1px solid#777;
+}
+
+.backup-manager .diff .box {
+    padding: 20px 30px;
+    border: 1px solid #777;
+    border-radius: 12px;
+}
+
+/* media */
+@media (max-width:620px){
+    .backup-manager .diff{
+        flex-direction: column;
+        gap:15px;
+        border-bottom: none;
+    }
+}
+/* end Backup Manager */

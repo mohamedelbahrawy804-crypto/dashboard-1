@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="This is our dashboard for you" />
+    <!-- main css template -->
+    <link rel="stylesheet" href="css/dashborder.css" />
+    <link rel="stylesheet" href="css/profile.css" />
+    <!-- framework template -->
+    <link rel="stylesheet" href="css/freamework.css" />
+    <!-- font-awesome library -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!--google fonts library-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Mozilla+Headline:wght@200..700&family=Noto+Sans+Mono:wght@100..900&family=Open+Sans:ital,wdth,wght@0,75..100,300..800;1,75..100,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- fav icon -->
+    <link
+      rel="shortcut icon"
+      href="image/favicon-32x32.png"
+      type="image/x-icon"
+    />
+    <title>Dashboard</title>
+  </head>
+
+  <body>
+    <div class="page d-flex">
+      <aside class="saidbar p-20 bg-white p-relative">
+        <h3 class="p-relative txt-c t-t-c m-t-0 mb-30">mohamed</h3>
+        <ul>
+          <li>
+            <a class="d-flex fs-14 align-c p-10 rad-6" href="index.html">
+              <i class="fa-solid fa-chart-line"></i>
+              <span class="f-bold">dashboard</span>
+            </a>
+          </li>
+          <li>
+            <a class="d-flex fs-14 align-c p-10 rad-6" href="setting.html">
+              <i class="fa-solid fa-gear fa-fw"></i>
+              <span class="f-bold">settings</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="active d-flex fs-14 align-c p-10 rad-6"
+              href="profile.html"
+            >
+              <i class="fa-solid fa-user fa-fw"></i>
+              <span class="f-bold">profile</span>
+            </a>
+          </li>
+          <li>
+            <a class="d-flex fs-14 align-c p-10 rad-6" href="projects.html">
+              <i class="fa-solid fa-diagram-project fa-fw"></i>
+              <span class="f-bold">projects</span>
+            </a>
+          </li>
+          <li>
+            <a class="d-flex fs-14 align-c p-10 rad-6" href="courses.html">
+              <i class="fa-solid fa-graduation-cap fa-fw"></i>
+              <span class="f-bold">courses</span>
+            </a>
+          </li>
+          <li>
+            <a class="d-flex fs-14 align-c p-10 rad-6" href="friends.html">
+              <i class="fa-solid fa-bars fa-fw"></i>
+              <span class="f-bold">friends</span>
+            </a>
+          </li>
+          <li>
+            <a class="d-flex fs-14 align-c p-10 rad-6" href="files.html">
+              <i class="fa-solid fa-file fa-fw"></i>
+              <span class="f-bold">files</span>
+            </a>
+          </li>
+          <li>
+            <a class="d-flex fs-14 align-c p-10 rad-6" href="plan.html">
+              <i class="fa-solid fa-pen fa-fw"></i>
+              <span class="f-bold">plans</span>
+            </a>
+          </li>
+        </ul>
+      </aside>
+      <div class="content w-full">
+        <!-- start head -->
+        <div class="head d-flex p-20 between-flex bg-white">
+          <div class="search p-relative">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+              type="search"
+              placeholder="Tape A Keyword"
+              class="p-10 rad-6"
+            />
+          </div>
+          <div class="right-head d-flex align-c m-r-10">
+            <span class="p-relative">
+              <i class="fa-solid fa-bell fa-lg p-relative m-r-10"></i>
+              <ul class="meg-not p-10 rad-6">
+                <li class="d-flex g-15">
+                  <span>mohamed</span>
+                  <p>new message</p>
+                </li>
+                <li class="d-flex g-15">
+                  <span>karim</span>
+                  <p>send connection</p>
+                </li>
+                <li class="d-flex g-15">
+                  <span>ammar</span>
+                  <p>sent photo</p>
+                </li>
+                <li class="d-flex g-15">
+                  <span>ahmed</span>
+                  <p>missed call</p>
+                </li>
+              </ul>
+            </span>
+            <img class="w-img-5" src="image/avatar.png" alt="" />
+          </div>
+        </div>
+        <!-- end head -->
+        <h1 class="p-relative p-20 t-t-c mb-30">profile</h1>
+        <div class="profile-page p-20">
+          <div class="profile-info bg-white p-20 rad-10 d-flex">
+            <div class="main-said center-flex flex-column">
+              <img src="image/avatar.png" alt="user photo" />
+              <p class="f-bold t-t-c">mohamed elbahrawy</p>
+              <span class="c-777 t-t-c"> level 20</span>
+              <span class="fs-14 c-777 p-relative rating-line"></span>
+              <div class="icons d-flex align-c">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+              </div>
+              <span class="c-777">550 rating</span>
+            </div>
+            <!-- start Information -->
+            <div class="Information">
+              <div class="box-info w-full">
+                <div class="box p-20 d-flex">
+                  <p class="c-777 mb-10 w-full">General Information</p>
+                  <div class="content d-flex g-15">
+                    <p class="t-t-c">
+                      <span class="c-777">full name:</span>mohamed elbahrawy
+                    </p>
+                    <p class="t-t-c"><span class="c-777">gender:</span>male</p>
+                    <p class="t-t-c"><span class="c-777">country</span>egypt</p>
+                    <div class="ship">
+                      <span class="check p-relative span-cursor"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="box-info w-full">
+                <div class="box p-20 d-flex">
+                  <p class="c-777 mb-10 w-full">General Information</p>
+                  <div class="content d-flex g-15">
+                    <p class="t-t-c">
+                      <span class="c-777">full name:</span>mohamed elbahrawy
+                    </p>
+                    <p class="t-t-c"><span class="c-777">gender:</span>male</p>
+                    <p class="t-t-c"><span class="c-777">country</span>egypt</p>
+                    <div class="ship">
+                      <span class="check p-relative span-cursor"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="box-info w-full">
+                <div class="box p-20 d-flex">
+                  <p class="c-777 mb-10 w-full">General Information</p>
+                  <div class="content d-flex g-15">
+                    <p class="t-t-c">
+                      <span class="c-777">full name:</span>mohamed elbahrawy
+                    </p>
+                    <p class="t-t-c"><span class="c-777">gender:</span>male</p>
+                    <p class="t-t-c"><span class="c-777">country</span>egypt</p>
+                    <div class="ship">
+                      <span class="check p-relative span-cursor"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="box-info w-full">
+                <div class="box p-20 d-flex">
+                  <p class="c-777 mb-10 w-full">General Information</p>
+                  <div class="content d-flex g-15">
+                    <p class="t-t-c">
+                      <span class="c-777">full name:</span>mohamed elbahrawy
+                    </p>
+                    <p class="t-t-c"><span class="c-777">gender:</span>male</p>
+                    <p class="t-t-c"><span class="c-777">country</span>egypt</p>
+                    <div class="ship">
+                      <span class="check p-relative span-cursor"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- end Information -->
+          <div class="skills-activities d-flex g-15 mt-10">
+            <div class="skills bg-white p-20">
+              <h3 class="t-t-c">my skills</h3>
+              <p class="c-777 t-t-c mb-10">complete skills list</p>
+              <div class="content">
+                <div>
+                  <span>html</span>
+                  <span>pugjs</span>
+                  <span>HAMl</span>
+                </div>
+                <div>
+                  <span>c++</span>
+                  <span>larval</span>
+                  <span>python</span>
+                  <span>cssom</span>
+                </div>
+                <div>
+                  <span>javascript</span>
+                  <span>node.js</span>
+                </div>
+                <div>
+                  <span>oop</span>
+                  <span>software</span>
+                  <span>os</span>
+                </div>
+                <div>
+                  <span>html</span>
+                  <span>pugjs</span>
+                  <span>HAMl</span>
+                </div>
+                <div>
+                  <span>html</span>
+                  <span>pugjs</span>
+                  <span>HAMl</span>
+                </div>
+                <div>
+                  <span>html</span>
+                  <span>pugjs</span>
+                  <span>HAMl</span>
+                </div>
+              </div>
+            </div>
+            <div class="activities p-20 w-full">
+              <h3>latest activities</h3>
+              <p class="t-t-c c-777 mb-10">
+                Latest Activities Done By The User
+              </p>
+              <div class="content">
+                <!-- start last active row -->
+                <div class="bg-white mt-10 rad-10 between-flex">
+                  <div class="name w-full d-flex align-c g-15">
+                    <img src="image/activity-01.png" alt="store photo" />
+                    <div class="text">
+                      <span>Store</span>
+                      <p class="c-777">Bought The Mastering Python Course</p>
+                    </div>
+                  </div>
+                  <div class="last-active txt-c">
+                    <p>18:10</p>
+                    <p class="c-777">Yesterday</p>
+                  </div>
+                </div>
+                <!-- end last active row -->
+
+                <!-- start last active row -->
+                <div class="bg-white mt-10 rad-10 between-flex">
+                  <div class="name w-full d-flex align-c g-15">
+                    <img src="image/activity-02.png" alt="store photo" />
+                    <div class="text">
+                      <span>Academy</span>
+                      <p class="c-777">Got The PHP Certificate</p>
+                    </div>
+                  </div>
+                  <div class="last-active txt-c">
+                    <p>18:10</p>
+                    <p class="c-777">Yesterday</p>
+                  </div>
+                </div>
+                <!-- end last active row -->
+                <!-- start last active row -->
+                <div class="bg-white mt-10 rad-10 between-flex">
+                  <div class="name w-full d-flex align-c g-15">
+                    <img src="image/activity-03.png" alt="store photo" />
+                    <div class="text">
+                      <span>Badges</span>
+                      <p class="c-777">Unlocked The 10 Skills Badge</p>
+                    </div>
+                  </div>
+                  <div class="last-active txt-c">
+                    <p>18:10</p>
+                    <p class="c-777">Yesterday</p>
+                  </div>
+                </div>
+                <!-- end last active row -->
+                <!-- start last active row -->
+                <div class="bg-white mt-10 rad-10 between-flex">
+                  <div class="name w-full d-flex align-c g-15">
+                    <img src="image/activity-01.png" alt="store photo" />
+                    <div class="text">
+                      <span>Store</span>
+                      <p class="c-777">Bought The Typescript Course</p>
+                    </div>
+                  </div>
+                  <div class="last-active txt-c">
+                    <p>18:10</p>
+                    <p class="c-777">Yesterday</p>
+                  </div>
+                </div>
+                <!-- end last active row -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

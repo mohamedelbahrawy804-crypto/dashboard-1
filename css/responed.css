@@ -1,0 +1,137 @@
+*{
+ text-decoration: none;
+ box-sizing: border-box;
+}
+body{
+    background-color: #0075ff;
+    height: 100vh;
+    overflow: hidden;
+}
+.icons>i:first-child,
+.icons>i:nth-child(2),
+.icons>i:last-child{
+    font-size: 450px;
+        animation-duration: 4s;
+        animation-timing-function: linear;
+        animation-iteration-count: infinite;
+        color: #fff;
+        position: absolute;
+        left: 18%;
+        bottom: -50px;
+        transform: translateX(-50%);
+}
+.icons>i:last-child{
+font-size: 240px;
+    left: 12%;
+    bottom: 30%;
+    animation-name:down;
+}
+
+.icons>i:first-child{
+    animation-name: open-me;
+}
+.icons>i:nth-child(2){
+    animation-name: close-me;
+    bottom: -120px;
+}
+@keyframes open-me{
+0%{
+    opacity: 1;
+}
+69%{
+    opacity: 1;
+}
+70%{
+    opacity: 0;
+}
+100%{
+    opacity: 0;
+}
+}
+@keyframes close-me{
+0% {
+        opacity: 0;
+    }
+
+    69% {
+        opacity: 0;
+    }
+
+    70% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+@keyframes down{
+    0%{
+        bottom: 100%;
+        transform: rotate(0deg);
+    }
+    50%{
+        transform: rotate(180deg);
+    }
+    69%{
+        bottom: -70%;
+
+    }
+    100%{
+    bottom: -70%;
+    }
+}
+.content{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: calc(100vh - 5px);
+    color:#fff;
+    line-height: 1.5;
+    background-color: #132c3b;;
+}
+.content .text{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;    
+}
+.content .text .thanks{
+    font-size:115px ;
+}
+.content .text .done {
+    font-size:35px ;
+    margin:0
+}
+.content .text .conaction {
+    font-size: 25px;
+}
+.content button{
+    margin-bottom: 15px;
+}
+.content button a{
+    color:#fff;
+    border:2px solid #777;
+    border-radius: 10px;
+}
+.content a{
+    font-size: 30px;
+    color:#fff;
+}
+.content a:hover {
+
+    color:red;
+}
+/* start media */
+@media (max-width:992px){
+    .icons{
+        display: none;
+    }
+}
+@media (max-width:445px){
+    .content .text .thanks {
+            line-height: 1;
+            font-size: 100px;
+    }
+}
+
+/* start media */

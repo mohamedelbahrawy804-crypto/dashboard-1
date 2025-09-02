@@ -1,0 +1,210 @@
+/* start component */
+.between-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.center-flex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* end component */
+.d-flex {
+    display: flex;
+
+}
+
+.flex-column {
+    flex-direction: column;
+}
+
+.space-between {
+    justify-content: space-between;
+}
+
+.align-c {
+    align-items: center;
+}
+
+.d-grid {
+    display: grid;
+}
+
+.g-10 {
+    gap: 10px;
+}
+
+.g-15 {
+    gap: 15px;
+}
+
+/* start padding+margin */
+/* media */
+@media(max-width:772px) {
+    .m-b-0 {
+        margin-bottom: 0;
+    }
+
+    .p-0 {
+        padding: 0;
+    }
+}
+
+.p-10 {
+    padding: 10PX;
+}
+
+.p-20 {
+    padding: 20px
+}
+
+.pb-20{
+    padding-bottom: 20px;
+}
+.p-b-30 {
+    padding-bottom: 30px;
+}
+
+.m-20 {
+    margin: 20px;
+
+}
+
+.m-t-0 {
+    margin-top: 0;
+}
+
+.mt-10 {
+    margin-top: 10px;
+}
+
+.mt-25 {
+    margin-top: 25px;
+}
+
+.m-r-10 {
+    margin-right: 10px;
+}
+
+.mb-10 {
+    margin-bottom: 10px;
+}
+
+.mb-15 {
+    margin-bottom: 15px;
+}
+
+.mb-30 {
+    margin-bottom: 30px;
+}
+
+.m-l-5 {
+    margin-left: 5px;
+}
+
+/* end padding+margin */
+/* start position */
+.p-relative {
+    position: relative;
+}
+
+/* end position */
+/* start fonts */
+.fs-20 {
+    font-size: 20px;
+}
+
+.fs-30 {
+    font-size: 30px;
+}
+
+.f-bold {
+    font-weight: bold;
+}
+
+.t-t-c {
+    text-transform: capitalize;
+}
+
+.txt-c {
+    text-align: center;
+}
+
+.fs-14 {
+    font-size: 14px;
+}
+
+.b-sheep {
+    padding: 5px 20px;
+    margin-top: 5px;
+    margin-right: 5px;
+    display: flex;
+    justify-self: right;
+    background-color: rgb(72, 72, 238);
+    font-weight: bold;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    color: #fff;
+}
+
+.bs-sheep {
+    padding: 5px 20px;
+    margin-top: 5px;
+    margin-right: 5px;
+    display: flex;
+    justify-self: right;
+    background-color: rgb(72, 72, 238);
+    font-weight: bold;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 20px;
+    color: #fff;
+}
+
+/* end fonts */
+/* colors */
+.bg-white {
+    background-color: #fff;
+}
+
+.c-777 {
+    color: #777;
+}
+
+/* end colors */
+/* border-radius */
+.rad-6 {
+    border-radius: 6px;
+}
+
+.rad-10 {
+    border-radius: 10px;
+}
+
+/*end border-radius */
+/* width */
+.w-full {
+    width: 100%;
+}
+
+/* left and right */
+.span-cursor {
+    width: 80px;
+    height: 30px;
+    background-color: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.5s;
+}
+
+.check:hover {
+    background-color: var(--blue-color);
+}

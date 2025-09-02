@@ -1,0 +1,100 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    bottom: 0;
+    text-decoration: none;
+}
+
+:focus {
+    outline: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    height: 100vh;
+    background-image: linear-gradient(to left, #143455, #22c9de);
+    background-repeat: no-repeat;
+}
+
+.page {
+    height: 100vh;
+
+}
+
+.page .content {
+    width: 400px;
+    height: 500px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #143221;
+    overflow: hidden;
+}
+
+.page .content .box-top {
+    justify-content: center;
+    background-image: linear-gradient(to right, #143455, #22c9de);
+}
+
+.page .content .box-top span {
+    font-size: 30px;
+    color: #fff;
+}
+
+.page .bottom-box .icons i {
+    font-size: 90px;
+}
+
+.page .bottom-box .icons i:first-child {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    color: blue;
+}
+
+.page .bottom-box .icons i:last-child {
+    z-index: 1;
+    color: darkblue;
+}
+
+.page .bottom-box span {
+    margin: 10px;
+    font-size: 45px;
+}
+
+.page .bottom-box .email-submit {
+    align-items: center;
+}
+
+.page .bottom-box input {
+    width: 80%;
+    padding: 10px;
+    border-radius: 6px 0 0 6px;
+    outline: none;
+    border: 1px solid #ddd;
+}
+
+.page .bottom-box .email-submit a {
+    padding: 0;
+    margin: 0;
+    height: 37px;
+    width: 60px;
+    border-radius: 0 6px 6px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(73, 73, 244, 0.8);
+    transition: 0.5s;
+}
+.page .bottom-box .email-submit a:hover{
+    background-color: rgb(0, 0, 255);
+}
+
+.page .bottom-box p {
+    color: #777;
+    position: absolute;
+    left: 50%;
+    bottom: -30px;
+    transform: translateX(-50%);
+}

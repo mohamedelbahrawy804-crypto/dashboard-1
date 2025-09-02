@@ -1,0 +1,60 @@
+.page-file .files-info{
+    grid-template-columns: repeat(auto-fit , minmax(200px , 1fr));
+}
+
+.page-file .files-info .box-file .file-name{
+    flex-direction: column;
+    line-height: 2;
+}
+.page-file .files-info .box-file .file-name img {
+    width: 115px;
+}
+
+
+.page-file .file-statistic{
+    width:400px;
+    height: 500px;
+}
+/* start media */
+@media (max-width:830px){
+    .page-file{
+        flex-direction: column-reverse;
+    }
+.page-file .file-statistic{
+    width:100%;
+    height: unset;
+}
+}
+/* end media */
+/* start Files Statistics */
+.page-file .file-statistic .content>div {
+border:2px solid #ddd;
+border-radius: 12px;
+margin-top: 20px;
+}
+.page-file .file-statistic .content>div .right-side> i{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    background-color: blue;
+}
+/* end Files Statistics */
+.page-file .file-statistic .upload-button{
+    margin-top:30px;
+    justify-self: center;
+    padding:10px;
+}
+.page-file .file-statistic .upload-button:hover>i{
+    animation:up-down 0.3s linear infinite;
+}
+@keyframes up-down{
+    0% , 100%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(-5px);
+    }
+}

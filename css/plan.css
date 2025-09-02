@@ -1,0 +1,84 @@
+.plan-page{
+    grid-template-columns: repeat(auto-fit , minmax(500px , 1fr));
+}
+@media (max-width:772px){
+    .plan-page {
+            grid-template-columns: repeat(auto-fit, minmax(400px , 1fr));
+        }
+}
+@media (max-width:600px) {
+    .plan-page {
+        grid-template-columns: repeat(auto-fit, minmax(300px , 1fr));
+    }
+}
+@media (max-width:500px) {
+    .plan-page {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+}
+@media (max-width:400px) {
+    .plan-page {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+}
+@media (max-width:300px) {
+    .plan-page {
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    }
+}
+/* start box */
+.plan-page .box {
+    border: 2px solid #000;
+}
+/* start heading of all boxes */
+.plan-page .box .box-heading{
+    flex-direction: column;
+    align-items: center;
+    padding:10px;
+    border:5px solid #fff;
+}
+.plan-page .box button {
+    justify-self: left;
+}
+/* start heading of all boxes */
+/* start heading- for change box and button background color */
+/* free box */
+.plan-page .box:first-child .box-heading{
+    background-color: #22c55e;
+    outline: 2px solid #22c55e;
+}
+.plan-page .box:first-child button{
+    background-color:#22c55e ;
+}
+/* basic box */
+.plan-page .box:nth-child(2) .box-heading {
+    background-color: #0075ff;
+        outline: 2px solid #0075ff;
+}
+.plan-page .box:nth-child(2) button {
+    background-color: #0075ff;
+}
+/* premium box */
+.plan-page .box:last-child  .box-heading{
+    background-color: #f59e0b;
+        outline: 2px solid #f59e0b;
+}
+.plan-page .box:last-child button {
+    background-color: #f59e0b;
+}
+/* start heading- for change color */
+/* start content */
+.plan-page .box .content-of-boxes ul li{
+    padding:10px 0;
+    margin:10px 0 ; 
+    border-bottom:1px solid #ddd;
+}
+
+.plan-page .box .content-of-boxes ul li span .true {
+    color:green;
+}
+.plan-page .box .content-of-boxes ul li span .false {
+    color: red;
+}
+/* end content */
+/* end free box */

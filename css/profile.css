@@ -1,0 +1,441 @@
+/* start global variables */
+:root {
+    --blue-color: #0075ff;
+    --red-color: #f44336;
+    --orange-color: #f59e0b;
+    --green-color: #22c55e;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "open sans", sans-serif;
+
+}
+
+*:focus {
+    outline: none;
+}
+
+li {
+    list-style: none;
+
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+::-webkit-scrollbar {
+    width: 15px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: #777;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: blue;
+}
+
+html {
+    overflow-y: scroll;
+    scrollbar-gutter: stable;
+}
+
+html::-webkit-scrollbar {
+    width: 15px;
+}
+
+html::-webkit-scrollbar-track {
+    background-color: #777;
+}
+
+html::-webkit-scrollbar-thumb {
+    background-color: blue;
+}
+
+/* end global variables */
+.page {
+    background-color: #F1F5F9;
+    min-height: 100vh;
+}
+
+.page .saidbar {
+    width: 250px;
+    box-shadow: 0 0 10px #777;
+}
+
+/* line and circle in the middle for h3 */
+.page .saidbar h3::before,
+.page .saidbar h3::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #000;
+}
+
+.page .saidbar h3::before {
+    bottom: -11px;
+    width: 115px;
+    height: 2px;
+}
+
+/* end line and circle in the middle for h3 */
+.page .saidbar h3::after {
+    bottom: -18px;
+    width: 11px;
+    height: 12px;
+    border-radius: 50%;
+    border: 3px solid #fff;
+}
+
+.page .saidbar>ul>li {
+    margin-bottom: 5px;
+}
+
+.page .saidbar>ul>li .active {
+    background-color: #f6f6f6;
+}
+
+.page .saidbar>ul>li:hover {
+    background-color: #f6f6f6;
+}
+
+.page .saidbar>ul>li span {
+    text-transform: capitalize;
+    margin-left: 10px;
+}
+
+/* start media for said bar even noe */
+@media (max-width:772px) {
+    .page .saidbar {
+        width: 58px;
+        padding: 10px;
+        transition: width 0.3s linear;
+    }
+
+    /* end media for said bar even noe */
+    /*hover on saidbar for make him larger than now */
+    .page .saidbar:hover {
+        position: absolute;
+        min-height: 100vh;
+        width: 250px;
+        padding: 20px;
+
+        z-index: 1;
+    }
+
+    .page .saidbar:hover ul>li>a>span,
+    .page .saidbar:hover h3::before,
+    .page .saidbar:hover h3::after {
+        display: block;
+    }
+
+    .page .saidbar:hover h3 {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    /*end hover on saidbar for make him larger than now */
+    .page .saidbar>ul>li>a {
+        padding: 5px;
+    }
+
+    .page .saidbar>ul>li>a>span,
+    .page .saidbar h3::before,
+    .page .saidbar h3::after {
+        display: none;
+    }
+
+    .page .saidbar>h3 {
+        margin-bottom: 5px;
+        font-weight: bold;
+        font-size: 9px;
+    }
+
+}
+
+/* end media for said bar even noe */
+/* start the header of page */
+/* start layout the search par on left in head */
+.head .search input {
+    padding-left: 35px;
+    border: 1px solid #ddd;
+    width: 75%;
+    transition: 0.3s;
+}
+
+.head .search i {
+    position: absolute;
+    top: 50%;
+    left: 7px;
+    transform: translateY(-50%);
+    color: #777;
+}
+
+.head .search:has(input:focus) i {
+    cursor: pointer;
+}
+
+.head .search input::placeholder {
+    position: relative;
+    left: 5px;
+}
+
+.head .search input:focus::placeholder {
+    color: transparent;
+}
+
+.head .search input:focus {
+    width: 100%;
+}
+
+/* end layout the search par on left in head */
+.right-head {
+    width: 25px;
+}
+
+.right-head img {
+    width: 100%;
+}
+
+.right-head span::before:not(:last-child) {
+    content: "";
+    position: absolute;
+    top: -5px;
+    right: 4px;
+    background-color: red;
+    border-radius: 50%;
+    width: 10px;
+    height: 10px;
+}
+
+.right-head span ul {
+    position: absolute;
+    top: calc(100% + 40px);
+    right: 0;
+    width: 250px;
+    background-color: #f6f4f4;
+    opacity: 0;
+    z-index: -1;
+    transition: 0.5S;
+}
+
+.right-head span>ul>li {
+    margin-bottom: 5px;
+    text-transform: capitalize;
+}
+
+.right-head span i:hover+ul {
+    opacity: 1;
+    z-index: 1;
+    top: calc(100% + 2px)
+}
+
+/* end the header of page */
+/* start the heading of the page */
+.page .content h1::before,
+.page .content h1::after {
+    content: "";
+    position: absolute;
+    bottom: 0px;
+    left: 22px;
+    height: 3px;
+}
+
+.page .content h1::before {
+    width: 165px;
+    background-color: #ffffff;
+}
+
+.page .content h1::after {
+    width: 65px;
+    background-color: #000000;
+}
+
+/* end the heading of the page */
+/* start profile information */
+
+.profile-info .main-said {
+    width: 400px;
+    height: unset;
+    line-height: 2;
+}
+
+.profile-info .main-said img {
+    width: 140px;
+}
+
+.profile-info .main-said .icons i {
+    color: gold;
+}
+
+.profile-info .main-said .rating-line {
+    margin: 10px 0;
+    width: 135px;
+    height: 6px;
+    border-radius: 6px;
+    background-color: #ddd;
+}
+
+.profile-info .main-said .rating-line::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 80%;
+    height: 100%;
+    background-color: blue;
+    border-radius: 6px;
+}
+
+@media (min-width:775px) {
+    .profile-info .main-said {
+        border-right: 1px solid black;
+    }
+}
+
+/* start information side */
+.profile-info .box-info .box {
+    flex-wrap: wrap;
+
+}
+
+.profile-info .box-info .box .content {
+    flex-wrap: wrap;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.profile-info .box-info .box,
+.profile-info .box-info .box .content {
+    flex-wrap: wrap;
+}
+
+.profile-info .box-info .box .content>p,
+.profile-info .box-info .box .content>div {
+    min-width: 250px;
+}
+
+.profile-info .box-info .box .content>.ship span {
+    display: block;
+    transition: 0.3s;
+}
+
+.profile-info .box-info .box .content>.ship span:hover {
+    background-color: var(--blue-color);
+}
+
+.profile-info .box-info .box .content>.ship span::before {
+    font-family: "font awesome 5 free";
+    content: "\f00d";
+    font-weight: 900;
+    position: absolute;
+    top: 50%;
+    right: 5px;
+    transform: translateY(-50%);
+    background-color: #fff;
+    border-radius: 12px;
+    width: 16px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.profile-info .box-info .box .content>.ship span:hover::before {
+    content: "\f00c";
+    right: calc(100% - 20px);
+
+}
+
+/* end information side */
+@media (max-width:775px) {
+    .profile-info {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .profile-info .main-said {
+        width: auto;
+        height: 330px;
+    }
+
+    .profile-info .box {
+        text-align: center;
+    }
+
+    .profile-info .box .content {
+        flex-direction: column;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .profile-info .box-info .box .content>p,
+    .profile-info .box-info .box .content>div {
+        min-width: auto;
+    }
+
+    .profile-info .box .content .ship span {
+        display: flex;
+        justify-self: center;
+
+    }
+}
+
+/* end profile information */
+/* start skills and lastest activities */
+/* start skills */
+.skills-activities .skills .content div {
+    margin-top: 20px;
+    padding-bottom: 10px;
+}
+
+.skills-activities .skills .content div:not(:last-child) {
+    border-bottom: 1px solid #ddd;
+}
+
+.skills-activities .skills .content div span {
+    padding: 5px;
+    background-color: #ebe9e9;
+    border-radius: 12px;
+    margin-right: 5px;
+}
+
+/* end skills */
+/* start lastest activities */
+
+.skills-activities .activities .content>div {
+    border-bottom: 1px solid #ddd;
+    line-height: 1.5;
+    padding: 20px 10px;
+}
+
+.skills-activities .activities .content>div img {
+    width: 50px;
+}
+
+/* end lastest activities */
+@media (max-width:950px) {
+    .skills-activities {
+        flex-direction: column;
+    }
+
+}
+
+@media (max-width:445px) {
+    .skills-activities .activities .content>div {
+        flex-direction: column;
+    }
+
+    .skills-activities .activities .content>div .name .text {
+        font-size: 10px;
+    }
+}
+
+/* end skills and lastest activities */

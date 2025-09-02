@@ -1,0 +1,40 @@
+.friends-page {
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+}
+@media (max-width:445px){
+.friends-page {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+}
+.friends-page .box .icon i{
+background-color: #d5d5d5;
+    padding: 5px;
+    border-radius: 6px;
+    color: #444;
+    transition: 0.3s;
+}
+.friends-page .box .icon i:hover{
+    color:#000;
+}
+.friends-page .box {
+    text-align: center;
+}
+
+.friends-page .box>span {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.friends-page .box img {
+    width: 100px;
+    border-radius: 50%;
+}
+
+.friends-page .person-info {
+    padding: 10px 0;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+.friends-page .box .buttons button:last-child{
+    background-color: red;
+}
